@@ -1,7 +1,7 @@
 // Textos de la interfaz en español e inglés
 export const T = {
   es: {
-    inicio: "Inicio", explorar: "Explorar", metodologia: "Metodología", acerca: "Acerca de",
+    inicio: "Inicio", explorar: "Explorar", proyecciones: "Proyecciones", metodologia: "Metodología", acerca: "Acerca de",
     tema: "Tema", indicador: "Indicador", mostrar: "Mostrar", cruzar: "Cruzar por",
     filtros: "Filtrar", departamento: "Departamento", municipio: "Municipio", area: "Área", sexo: "Sexo",
     edad: "Edad", grado: "Grado de urbanización", todos: "Todos", todas: "Todas", ninguno: "Sin cruce",
@@ -45,7 +45,7 @@ export const T = {
     tema_claro: "Claro", tema_oscuro: "Oscuro",
   },
   en: {
-    inicio: "Home", explorar: "Explore", metodologia: "Methodology", acerca: "About",
+    inicio: "Home", explorar: "Explore", proyecciones: "Projections", metodologia: "Methodology", acerca: "About",
     tema: "Topic", indicador: "Indicator", mostrar: "Show", cruzar: "Break down by",
     filtros: "Filter", departamento: "Department", municipio: "Municipality", area: "Area", sexo: "Sex",
     edad: "Age", grado: "Degree of urbanization", todos: "All", todas: "All", ninguno: "No breakdown",

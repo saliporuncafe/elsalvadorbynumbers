@@ -17,7 +17,7 @@ export function paginaMetodologia(lang, CAT) {
       </ul>
       <div class="recuadro" style="margin-top:40px">
         <h3 class="grafico-titulo">Sources and licenses</h3>
-        <p class="cuerpo-sm">Data: BCR / ONEC, 2024 Population and Housing Census. Boundaries: geoBoundaries (public domain). Code: MIT. Aggregated tables: CC BY 4.0.</p>
+        <p class="cuerpo-sm">Data: BCR / ONEC, 2024 Population and Housing Census. Projections: BCR, Population estimates and projections 2025 (1950–2050) and United Nations, World Population Prospects 2024. Boundaries: geoBoundaries (public domain). Code: MIT. Aggregated tables: CC BY 4.0.</p>
       </div>
     </article>`;
   }
@@ -35,7 +35,7 @@ export function paginaMetodologia(lang, CAT) {
     </ul>
     <div class="recuadro" style="margin-top:40px">
       <h3 class="grafico-titulo">Fuentes y licencias</h3>
-      <p class="cuerpo-sm">Datos: BCR / ONEC, Censo de Población y Vivienda 2024. Límites: geoBoundaries (dominio público). Código: MIT. Tablas agregadas: CC BY 4.0.</p>
+      <p class="cuerpo-sm">Datos: BCR / ONEC, Censo de Población y Vivienda 2024. Proyecciones: BCR, Estimaciones y proyecciones de población 2025 (1950–2050) y Naciones Unidas, World Population Prospects 2024. Límites: geoBoundaries (dominio público). Código: MIT. Tablas agregadas: CC BY 4.0.</p>
     </div>
   </article>`;
 }

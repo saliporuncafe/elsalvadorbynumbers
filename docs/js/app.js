@@ -3,6 +3,7 @@ import { T, fmtN, fmtPct, fmtPP, fmtTasa } from "./i18n.js";
 import { cargarCatalogo, cargarIndicador, cargarGeo, cargarPiramide, agregar, total, disponible, cuboCSV, aCSV, descargar } from "./datos.js";
 import { barras, apiladas, mapa, piramide, SERIES } from "./graficos.js";
 import { paginaMetodologia, paginaAcerca } from "./paginas.js";
+import { paginaProyecciones } from "./proyecciones.js";
 
 const MIN_N = 30;
 const ACTUALIZADO = { es: "Actualizado 4 dic 2026", en: "Updated Dec 4, 2026" };
@@ -87,6 +88,7 @@ async function ruta() {
   marcarNav(path);
   try {
     if (path.startsWith("/explorar")) await paginaExplorar(p);
+    else if (path.startsWith("/proyecciones")) await paginaProyecciones(app, lang, p, escribirHash);
     else if (path.startsWith("/metodologia")) { app.innerHTML = paginaMetodologia(lang, CAT); document.title = `${t().metodologia} · El Salvador by Numbers`; }
     else if (path.startsWith("/acerca")) { app.innerHTML = paginaAcerca(lang); document.title = `${t().acerca} · El Salvador by Numbers`; }
     else await paginaInicio();

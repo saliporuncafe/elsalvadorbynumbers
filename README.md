@@ -4,6 +4,8 @@ Datos de El Salvador contados con cifras: cifras grandes, tablas que se leen de 
 
 *Data about El Salvador, told with numbers.*
 
+**Sitio / Site: https://saliporuncafe.github.io/elsalvadorbynumbers/**
+
 ## Qué hay en esta primera versión
 
 Un **explorador del Censo de Población y Vivienda 2024** (BCR / ONEC) con 60 indicadores en 10 temas: población, educación, trabajo, tecnología, identidad y discapacidad, migración y remesas, hogares, equipamiento del hogar, vivienda y servicios, y mortalidad.
@@ -17,7 +19,7 @@ Cada indicador se puede:
 ## Estructura
 
 ```
-docs/                 el sitio (se publica con GitHub Pages)
+docs/                 el sitio
   index.html
   css/                tokens del manual de marca y estilos
   js/                 aplicación (sin paso de compilación)
@@ -43,19 +45,6 @@ python pipeline/construir.py --bases "ruta/a/la/carpeta/del/censo" --salida docs
 ```
 
 Para agregar o cambiar un indicador, edita `pipeline/indicadores.py` y vuelve a ejecutar el script.
-
-## Ver el sitio en tu computadora
-
-```bash
-cd docs
-python -m http.server 8000
-```
-
-y abre http://localhost:8000
-
-## Publicar con GitHub Pages
-
-En el repositorio: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / carpeta `/docs` → Save**. El sitio queda en `https://saliporuncafe.github.io/elsalvadorbynumbers/`.
 
 ## Licencias
 

@@ -1,8 +1,8 @@
 # El Salvador by Numbers
 
-Datos de El Salvador contados con cifras. Un sitio de periodismo de datos al estilo de FiveThirtyEight: cifras grandes, tablas densas y la fuente siempre a la vista.
+Datos de El Salvador contados con cifras: cifras grandes, tablas que se leen de un vistazo y la fuente siempre a la vista.
 
-*Data about El Salvador, told with numbers. A FiveThirtyEight-style data journalism site, in Spanish and English.*
+*Data about El Salvador, told with numbers.*
 
 ## Qué hay en esta primera versión
 

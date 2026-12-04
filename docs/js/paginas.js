@@ -58,7 +58,7 @@ export function paginaAcerca(lang) {
     return `<article class="cuerpo">
       <div class="etiqueta">About</div>
       <h1 class="titular-1" style="margin:8px 0 24px">Data about El Salvador, told with numbers</h1>
-      <p><b>El Salvador by Numbers</b> is an independent data journalism project in the tradition of FiveThirtyEight: big, clear figures, dense tables you can read at a glance, and the source always visible.</p>
+      <p><b>El Salvador by Numbers</b> is an independent data project about El Salvador: big, clear figures, dense tables you can read at a glance, and the source always visible.</p>
       <p>This first version is an explorer of the 2024 census. More topics will follow: economy, migration, security, climate and elections.</p>
       <p>It is a personal project by Diego Bado. The code and the aggregated data are open on <a href="${REPO}">GitHub</a>; corrections and suggestions are welcome as issues in the repository.</p>
       <p class="meta" style="margin-top:32px">Corrections are made in public and marked CORRECTED with a footnote.</p>
@@ -67,7 +67,7 @@ export function paginaAcerca(lang) {
   return `<article class="cuerpo">
     <div class="etiqueta">Acerca de</div>
     <h1 class="titular-1" style="margin:8px 0 24px">Datos de El Salvador, contados con cifras</h1>
-    <p><b>El Salvador by Numbers</b> es un proyecto independiente de periodismo de datos en la tradición de FiveThirtyEight: cifras grandes y claras, tablas densas que se leen de un vistazo y la fuente siempre a la vista.</p>
+    <p><b>El Salvador by Numbers</b> es un proyecto independiente de datos sobre El Salvador: cifras grandes y claras, tablas densas que se leen de un vistazo y la fuente siempre a la vista.</p>
     <p>Esta primera versión es un explorador del censo de 2024. Después vendrán más temas: economía, migración, seguridad, clima y elecciones.</p>
     <p>Es un proyecto personal de Diego Bado. El código y los datos agregados están abiertos en <a href="${REPO}">GitHub</a>; las correcciones y sugerencias son bienvenidas como <i>issues</i> en el repositorio.</p>
     <p class="meta" style="margin-top:32px">Las correcciones se hacen en público y se marcan como CORREGIDO, con una nota al pie.</p>

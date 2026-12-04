@@ -54,18 +54,23 @@ export function paginaMetodologia(lang, CAT) {
 }
 
 export function paginaAcerca(lang) {
+  const boton = (txt) => `<a class="btn" href="#/explorar" style="display:inline-block;text-decoration:none;margin-top:8px">${txt} →</a>`;
   if (lang === "en") {
     return `<article class="cuerpo">
       <div class="etiqueta">About</div>
-      <h1 class="titular-1" style="margin:8px 0 24px">A hobby project by Diego Bado</h1>
-      <p><b>El Salvador by Numbers</b> is a personal project by Diego Bado, made out of curiosity and a liking for numbers about El Salvador.</p>
-      <p>The code and the data are open on <a href="${REPO}">GitHub</a>.</p>
+      <h1 class="titular-1" style="margin:8px 0 24px">El Salvador, in numbers you can actually read</h1>
+      <p>Six million people. Nearly two million households. One country that fits in a spreadsheet, if you know where to look.</p>
+      <p><b>El Salvador by Numbers</b> takes the official data and turns it into clear figures, charts you get at a glance and tables you can download. No jargon, no 300-page PDFs.</p>
+      <p>A hobby project by <b>Diego Bado</b>, built for fun and open to everyone. Code and data on <a href="${REPO}">GitHub</a>.</p>
+      ${boton("Explore the census")}
     </article>`;
   }
   return `<article class="cuerpo">
     <div class="etiqueta">Acerca de</div>
-    <h1 class="titular-1" style="margin:8px 0 24px">Un proyecto por gusto de Diego Bado</h1>
-    <p><b>El Salvador by Numbers</b> es un proyecto personal de Diego Bado, hecho por curiosidad y por el gusto de contar El Salvador con cifras.</p>
-    <p>El código y los datos están abiertos en <a href="${REPO}">GitHub</a>.</p>
+    <h1 class="titular-1" style="margin:8px 0 24px">El Salvador, en cifras que sí se entienden</h1>
+    <p>Seis millones de personas. Casi dos millones de hogares. Un país entero que cabe en una tabla, si sabes dónde buscar.</p>
+    <p><b>El Salvador by Numbers</b> toma los datos oficiales y los convierte en cifras claras, gráficos que se entienden de un vistazo y tablas que puedes descargar. Sin tecnicismos y sin PDF de 300 páginas.</p>
+    <p>Un proyecto por gusto de <b>Diego Bado</b>, abierto para todos. El código y los datos están en <a href="${REPO}">GitHub</a>.</p>
+    ${boton("Explorar el censo")}
   </article>`;
 }

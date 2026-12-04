@@ -100,33 +100,37 @@ export function apiladas(el, grupos, cats, colores, { fmt, desc, alto = 30 } = {
 }
 
 /**
- * Mapa de coropletas por departamento. valores: Map(depto -> number|null)
+ * Mapa de coropletas. geo: FeatureCollection; clave: propiedad que identifica cada polígono ("depto" o "mun");
+ * valores: Map(clave -> number|null). abr: etiquetas opcionales sobre cada polígono.
  */
-export function mapa(el, geo, valores, { fmt, sel, onClick, abr, nombres, desc } = {}) {
+export function mapa(el, geo, valores, { fmt, sel, onClick, abr, nombres, desc, clave = "depto" } = {}) {
   el.innerHTML = "";
   const W = ancho(el), H = Math.round(W * 0.56);
   const proj = d3.geoMercator().fitExtent([[4, 4], [W - 4, H - 4]], geo);
   const path = d3.geoPath(proj);
+  const id = (d) => d.properties[clave];
   const vals = [...valores.values()].filter((v) => v != null);
   const [lo, hi] = d3.extent(vals);
   const paso = (hi - lo) / 6 || 1;
   const bin = (v) => (v == null ? -1 : Math.min(5, Math.floor((v - lo) / paso)));
   const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", desc || "");
   svg.append("g").selectAll("path").data(geo.features).join("path")
-    .attr("class", (d) => "depto" + (sel === d.properties.depto ? " sel" : ""))
+    .attr("class", (d) => "depto" + (sel === id(d) ? " sel" : ""))
     .attr("d", path)
-    .attr("fill", (d) => { const b = bin(valores.get(d.properties.depto)); return b < 0 ? css("--paper-stripe") : css(SEQ[b]); })
+    .attr("fill", (d) => { const b = bin(valores.get(id(d))); return b < 0 ? css("--paper-stripe") : css(SEQ[b]); })
     .attr("tabindex", 0).attr("role", "button")
-    .attr("aria-label", (d) => `${nombres.get(d.properties.depto)}: ${fmt(valores.get(d.properties.depto))}`)
-    .on("mousemove", (ev, d) => mostrarTip(ev, nombres.get(d.properties.depto), [fmt(valores.get(d.properties.depto))]))
+    .attr("aria-label", (d) => `${nombres.get(id(d))}: ${fmt(valores.get(id(d)))}`)
+    .on("mousemove", (ev, d) => mostrarTip(ev, nombres.get(id(d)), [fmt(valores.get(id(d)))]))
     .on("mouseleave", ocultarTip)
-    .on("click", (ev, d) => onClick && onClick(d.properties.depto))
-    .on("keydown", (ev, d) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); onClick && onClick(d.properties.depto); } });
-  svg.append("g").selectAll("text").data(geo.features).join("text").attr("class", "depto-lbl")
-    .attr("transform", (d) => `translate(${path.centroid(d)})`).attr("text-anchor", "middle").attr("dy", 4)
-    .style("fill", (d) => (bin(valores.get(d.properties.depto)) >= 3 ? "#FFFFFF" : "#15171C"))
-    .text((d) => abr.get(d.properties.depto));
-  // leyenda: escala de 6 pasos
+    .on("click", (ev, d) => onClick && onClick(id(d)))
+    .on("keydown", (ev, d) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); onClick && onClick(id(d)); } });
+  if (sel != null) svg.select("g").selectAll("path.sel").raise();
+  if (abr) {
+    svg.append("g").selectAll("text").data(geo.features).join("text").attr("class", "depto-lbl")
+      .attr("transform", (d) => `translate(${path.centroid(d)})`).attr("text-anchor", "middle").attr("dy", 4)
+      .style("fill", (d) => (bin(valores.get(id(d))) >= 3 ? "#FFFFFF" : "#15171C"))
+      .text((d) => abr.get(id(d)) ?? "");
+  }
   const ley = document.createElement("div");
   ley.innerHTML = `<div class="escala">${SEQ.map((s) => `<i style="background:var(${s})"></i>`).join("")}</div>
     <div class="escala-lbl meta"><span>${fmt(lo)}</span><span>${fmt(hi)}</span></div>`;

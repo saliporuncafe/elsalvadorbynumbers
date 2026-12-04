@@ -13,7 +13,7 @@ export function getJSON(ruta) {
 
 export const cargarCatalogo = () => getJSON("data/catalogo.json");
 export const cargarIndicador = (id) => getJSON(`data/indicadores/${id}.json`);
-export const cargarGeo = () => getJSON("data/geo/departamentos.geojson");
+export const cargarGeo = (nivel = "dep") => getJSON(nivel === "mun" ? "data/geo/municipios.geojson" : "data/geo/departamentos.geojson");
 export const cargarPiramide = () => getJSON("data/piramide.json");
 
 // Dimensiones por las que se puede cruzar o filtrar, y la columna del cubo de la que dependen

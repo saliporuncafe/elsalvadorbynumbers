@@ -14,7 +14,7 @@ Cada indicador se puede:
 
 - **cruzar** por sexo, grupo de edad, área urbana/rural, grado de urbanización, departamento o municipio (los 44 de 2024);
 - **filtrar** por cualquiera de esas mismas dimensiones;
-- ver en un **mapa por departamento**, en una **tabla** y **descargar en CSV**.
+- ver en un **mapa por departamento o municipio**, en una **tabla** y **descargar en CSV**.
 
 ## Estructura
 
@@ -27,7 +27,7 @@ docs/                 el sitio
     catalogo.json     temas, indicadores y catálogos geográficos
     indicadores/      un archivo por indicador
     piramide.json     población por edad quinquenal y sexo
-    geo/              límites departamentales
+    geo/              límites de departamentos y municipios
   vendor/             D3 v7 (licencia ISC)
 pipeline/             scripts en Python que producen docs/data
 ```
@@ -51,7 +51,7 @@ Para agregar o cambiar un indicador, edita `pipeline/indicadores.py` y vuelve a 
 - **Código:** MIT (ver `LICENSE`).
 - **Tablas agregadas** (`docs/data/indicadores`, `catalogo.json`, `piramide.json`): CC BY 4.0. Cita "El Salvador by Numbers, con datos del BCR/ONEC".
 - **Datos de origen:** BCR / ONEC, Censo de Población y Vivienda 2024.
-- **Límites departamentales:** geoBoundaries, a partir de OpenStreetMap (CC BY-SA 2.0).
+- **Límites:** geoBoundaries (dominio público), agrupados en los 44 municipios de 2024.
 - **D3:** licencia ISC (`docs/vendor/D3-LICENSE`).
 
 Proyecto personal de Diego Bado.

@@ -156,7 +156,8 @@ async function paginaInicio() {
 async function paginaExplorar(p) {
   const id = indMeta(p.i) ? p.i : "hog_remesas";
   const meta = indMeta(id);
-  const [ind, geo] = await Promise.all([cargarIndicador(id), cargarGeo()]);
+  const nivel = p.nivel === "mun" ? "mun" : "dep";
+  const [ind, geoTodo] = await Promise.all([cargarIndicador(id), cargarGeo(nivel)]);
   const esConteo = ind.tipo === "conteo";
   const pob = ind.tasa ? await cargarIndicador("pob_total") : null;
   const num = (v) => (v === undefined || v === "" ? null : Number(v));
@@ -165,6 +166,7 @@ async function paginaExplorar(p) {
     x: p.x ?? (esConteo ? "dep" : ""),
     c: Math.min(num(p.c) ?? ind.destacada, ind.cats.length - 1),
     dep: num(p.dep), mun: num(p.mun), area: p.area || null, sexo: num(p.sexo), edad: num(p.edad),
+    nivel: nivel === "mun" ? "mun" : null,
   };
   if (st.x && !disponible(ind, st.x)) st.x = "";
   for (const d of ["sexo", "edad", "area"]) if (!disponible(ind, d)) st[d] = null;
@@ -318,13 +320,19 @@ async function paginaExplorar(p) {
         <div class="pie meta">${h(pieTxt)}</div></section>` : ""}
 
       ${mostrarMapa ? `<section class="grafico modulo">
-        <div class="etiqueta">${t().mapa_titulo}</div>
-        <h2 class="grafico-titulo" id="mapa-tit"></h2>
-        <p class="grafico-subtitulo">${h(esConteo ? (ind.tasa ? t().mapa_sub_tasa : t().mapa_sub_conteo) : t().mapa_sub(minus(catLbl)))}</p>
-        <div class="${st.x === "dep" ? "" : "mapa-y-barras"}" style="margin-top:16px">
-          <div id="g-mapa"></div>${st.x === "dep" ? "" : `<div id="g-deps"></div>`}
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div class="etiqueta">${nivel === "mun" ? t().mapa_titulo_mun : t().mapa_titulo}</div>
+          <div class="seg" id="c-nivel" role="group" aria-label="${t().nivel_mapa}">
+            <button type="button" data-n="dep" aria-pressed="${nivel === "dep"}">${t().departamento}</button>
+            <button type="button" data-n="mun" aria-pressed="${nivel === "mun"}">${t().municipio}</button>
+          </div>
         </div>
-        <div class="pie meta">${h(pieTxt)} · ${lang === "es" ? "Límites" : "Boundaries"}: geoBoundaries / OpenStreetMap (CC BY-SA)</div>
+        <h2 class="grafico-titulo" id="mapa-tit" style="margin-top:8px"></h2>
+        <p class="grafico-subtitulo">${h(esConteo ? (ind.tasa ? t().mapa_sub_tasa : t().mapa_sub_conteo) : t().mapa_sub(minus(catLbl)))}</p>
+        <div class="${st.x === nivel ? "" : "mapa-y-barras"}" style="margin-top:16px">
+          <div id="g-mapa"></div>${st.x === nivel ? "" : `<div id="g-deps"></div>`}
+        </div>
+        <div class="pie meta">${h(pieTxt)} · ${lang === "es" ? "Límites: geoBoundaries (dominio público), agrupados en los 44 municipios de 2024" : "Boundaries: geoBoundaries (public domain), grouped into the 44 municipalities of 2024"}</div>
       </section>` : ""}
 
       <section class="grafico modulo">
@@ -376,30 +384,46 @@ async function paginaExplorar(p) {
       { fmt: (v) => fmtPct(v), desc: meta.titulo[lang] });
   }
 
-  // --- mapa por departamento (todos los filtros menos el territorial)
+  // --- mapa por departamento o municipio (todos los filtros menos el territorial)
   if (mostrarMapa) {
     const fSinTerr = { ...filtros, dep: null, mun: null };
-    const agD = agregar(ind, fSinTerr, "dep");
-    const agDP = pob ? agregar(pob, fSinTerr, "dep") : null;
+    const agT = agregar(ind, fSinTerr, nivel);
+    const agTP = pob ? agregar(pob, fSinTerr, nivel) : null;
+    const nd = nomDep(), nm = nomMun();
+    const nombres = nivel === "mun" ? nm : nd;
+    let unidades = nivel === "mun" ? CAT.municipios.filter((m) => m.depto !== 15).map((m) => m.cod) : CAT.departamentos.map((d) => d.cod);
+    let geo = geoTodo;
+    if (nivel === "mun" && st.dep) {
+      unidades = unidades.filter((c) => Math.floor(c / 100) === st.dep);
+      geo = { type: "FeatureCollection", features: geoTodo.features.filter((f) => f.properties.depto === st.dep) };
+    }
     const vals = new Map();
-    for (const d of CAT.departamentos) vals.set(d.cod, valorGrupo(agD.get(d.cod), agDP?.get(d.cod)));
+    for (const c of unidades) vals.set(c, valorGrupo(agT.get(c), agTP?.get(c)));
     const orden = [...vals.entries()].filter(([, v]) => v != null).sort((a, b) => b[1] - a[1]);
-    const nd = nomDep();
     if (orden.length) {
       const [mx, mn] = [orden[0], orden[orden.length - 1]];
       document.getElementById("mapa-tit").textContent = lang === "es"
-        ? `${nd.get(mx[0])} está arriba con ${fmtV(mx[1])}; ${nd.get(mn[0])}, abajo con ${fmtV(mn[1])}`
-        : `${nd.get(mx[0])} is highest at ${fmtV(mx[1])}; ${nd.get(mn[0])} is lowest at ${fmtV(mn[1])}`;
+        ? `${nombres.get(mx[0])} está arriba con ${fmtV(mx[1])}; ${nombres.get(mn[0])}, abajo con ${fmtV(mn[1])}`
+        : `${nombres.get(mx[0])} is highest at ${fmtV(mx[1])}; ${nombres.get(mn[0])} is lowest at ${fmtV(mn[1])}`;
     }
-    const irDep = (cod) => { const nuevo = { ...st, dep: st.dep === cod ? null : cod, mun: null }; escribirHash("/explorar", nuevo); ruta(); };
+    const sel = nivel === "mun" ? st.mun : st.dep;
+    const clic = (cod) => {
+      const nuevo = nivel === "mun"
+        ? { ...st, dep: Math.floor(cod / 100), mun: st.mun === cod ? null : cod }
+        : { ...st, dep: st.dep === cod ? null : cod, mun: null };
+      escribirHash("/explorar", nuevo); ruta();
+    };
     mapa(document.getElementById("g-mapa"), geo, vals, {
-      fmt: fmtV, sel: st.dep, onClick: irDep, nombres: nd,
-      abr: new Map(CAT.departamentos.map((d) => [d.cod, d.abr])), desc: document.getElementById("mapa-tit").textContent,
+      fmt: fmtV, sel, onClick: clic, nombres, clave: nivel === "mun" ? "mun" : "depto",
+      abr: nivel === "mun" ? (st.dep ? new Map(unidades.map((c) => [c, nm.get(c).replace(nd.get(st.dep) + " ", "")])) : null)
+        : new Map(CAT.departamentos.map((d) => [d.cod, d.abr])),
+      desc: document.getElementById("mapa-tit").textContent,
     });
-    if (st.x !== "dep") {
-      barras(document.getElementById("g-deps"), orden.map(([k, v]) => ({ label: nd.get(k), value: v, color: k === st.dep ? "--dorado" : "--azul" })),
+    if (st.x !== nivel) {
+      barras(document.getElementById("g-deps"), orden.map(([k, v]) => ({ label: nombres.get(k), value: v, color: k === sel ? "--dorado" : "--azul" })),
         { fmt: fmtVEje, alto: 24, referencia: vPais != null && !hayFiltro ? vPais : null, refLabel: `${t().pais} ${fmtV(vPais)}` });
     }
+    document.querySelectorAll("#c-nivel button").forEach((bt) => (bt.onclick = () => { escribirHash("/explorar", { ...st, nivel: bt.dataset.n === "mun" ? "mun" : null }); ruta(); }));
   }
 
   // --- tabla

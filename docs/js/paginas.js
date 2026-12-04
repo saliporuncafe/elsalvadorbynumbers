@@ -9,7 +9,7 @@ export function paginaMetodologia(lang, CAT) {
       <h1 class="titular-1" style="margin:8px 0 24px">How these numbers are made</h1>
       <p>Every figure on this site is calculated from the microdata of the <b>2024 Population and Housing Census</b> (VII Population Census and VI Housing Census), published by the Central Reserve Bank of El Salvador (BCR) through the National Office of Statistics and Census (ONEC). The census counted <b>6,029,976 people</b>, 1,920,668 households and 2,270,026 dwellings.</p>
       <h2 class="titular-2" style="margin:40px 0 12px">From microdata to tables</h2>
-      <p>The five official databases (population, households, dwellings, international emigration and mortality) are processed with a public Python script (<a href="${REPO}/tree/main/pipeline">pipeline/</a>). The script groups the answers into ${n} indicators and counts how many people, households or dwellings fall in each combination of municipality, degree of urbanization, sex and age group. Only these aggregated tables are published; the microdata are not stored in the repository.</p>
+      <p>The figures are calculated with a public Python script (<a href="${REPO}/tree/main/pipeline">pipeline/</a>) from the official census databases. Only aggregated tables are published.</p>
       <h2 class="titular-2" style="margin:40px 0 12px">Definitions</h2>
       <ul>
         <li><b>Percentages</b> are calculated over valid answers. "Don't know" and blank answers are excluded, and each chart says how many cases that leaves out.</li>
@@ -33,7 +33,7 @@ export function paginaMetodologia(lang, CAT) {
     <h1 class="titular-1" style="margin:8px 0 24px">Cómo se hacen estas cifras</h1>
     <p>Cada cifra de este sitio se calcula a partir de los microdatos del <b>Censo de Población y Vivienda 2024</b> (VII Censo de Población y VI de Vivienda), publicados por el Banco Central de Reserva de El Salvador (BCR) por medio de la Oficina Nacional de Estadística y Censos (ONEC). El censo contó <b>6,029,976 personas</b>, 1,920,668 hogares y 2,270,026 viviendas.</p>
     <h2 class="titular-2" style="margin:40px 0 12px">De los microdatos a las tablas</h2>
-    <p>Las cinco bases oficiales (población, hogares, viviendas, emigración internacional y mortalidad) se procesan con un script público en Python (<a href="${REPO}/tree/main/pipeline">pipeline/</a>). El script agrupa las respuestas en ${n} indicadores y cuenta cuántas personas, hogares o viviendas hay en cada combinación de municipio, grado de urbanización, sexo y grupo de edad. Solo se publican esas tablas agregadas; los microdatos no se guardan en el repositorio.</p>
+    <p>Las cifras se calculan con un script público en Python (<a href="${REPO}/tree/main/pipeline">pipeline/</a>) a partir de las bases oficiales del censo. Solo se publican tablas agregadas.</p>
     <h2 class="titular-2" style="margin:40px 0 12px">Definiciones</h2>
     <ul>
       <li>Los <b>porcentajes</b> se calculan sobre las respuestas válidas. Se excluyen las respuestas "no sabe" y las vacías, y cada gráfico dice cuántos casos quedan fuera.</li>

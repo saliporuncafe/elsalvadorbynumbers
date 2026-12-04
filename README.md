@@ -4,7 +4,7 @@ Datos de El Salvador contados con cifras: cifras grandes, tablas que se leen de 
 
 *Data about El Salvador, told with numbers.*
 
-**Sitio / Site: https://saliporuncafe.github.io/elsalvadorbynumbers/**
+**Sitio / Site: https://elsalvadorbynumbers.lat**
 
 ## Qué hay en esta primera versión
 

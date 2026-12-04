@@ -1,0 +1,103 @@
+// Textos de la interfaz en español e inglés
+export const T = {
+  es: {
+    inicio: "Inicio", explorar: "Explorar", metodologia: "Metodología", acerca: "Acerca de",
+    tema: "Tema", indicador: "Indicador", mostrar: "Mostrar", cruzar: "Cruzar por",
+    filtros: "Filtrar", departamento: "Departamento", municipio: "Municipio", area: "Área", sexo: "Sexo",
+    edad: "Edad", grado: "Grado de urbanización", todos: "Todos", todas: "Todas", ninguno: "Sin cruce",
+    urbana: "Urbana", rural: "Rural", pais: "El Salvador",
+    fuente: "Fuente", nota: "Nota", universo: "Universo", descargar_vista: "Descargar CSV de esta vista",
+    descargar_cubo: "Descargar tabla completa (CSV)", copiar_enlace: "Copiar enlace", copiado: "Enlace copiado",
+    vs_pais: "vs. promedio nacional", personas: "personas", hogares: "hogares", viviendas: "viviendas",
+    emigrantes: "emigrantes", fallecidos: "fallecidos",
+    por_mil: "por cada 1,000 habitantes", total: "Total", casos: "casos",
+    n_bajo: "Grupos con menos de 30 casos no se muestran (—).",
+    sexo_jef: "Sexo de la jefatura", edad_jef: "Edad de la jefatura",
+    sexo_fall: "Sexo de la persona fallecida", edad_fall: "Edad al morir",
+    edad_emi: "Edad actual del emigrante", sexo_emi: "Sexo del emigrante",
+    no_disp: "No disponible para este indicador",
+    excluidos: (n) => `Se excluyen ${n} casos sin respuesta o "no sabe".`,
+    mayor: (g, v) => `el valor más alto está en ${g} (${v})`,
+    menor: (g, v) => `el más bajo, en ${g} (${v})`,
+    dos: (a, va, b, vb, d) => `${a}: ${va}; ${b}: ${vb}. Diferencia de ${d}`,
+    mapa_titulo: "Por departamento", mapa_sub: (c) => `Porcentaje: ${c}. Clic en un departamento para filtrar`,
+    mapa_sub_conteo: "Total por departamento. Clic en un departamento para filtrar",
+    mapa_sub_tasa: "Por cada 1,000 habitantes. Clic en un departamento para filtrar",
+    composicion: "Composición completa", composicion_sub: "Distribución de todas las categorías",
+    tabla: "Tabla de datos", piramide: "Pirámide de población",
+    piramide_t: "La población salvadoreña es joven, pero la base de la pirámide ya se estrecha",
+    piramide_s: "Población censada por grupos de edad de cinco años y sexo, 2024",
+    hombres: "Hombres", mujeres: "Mujeres",
+    portada_etq: "Censo de Población y Vivienda 2024",
+    portada_t: "personas viven en El Salvador según el censo de 2024",
+    portada_txt: "Explora los resultados del censo por tema y crúzalos por sexo, edad, área y territorio. Cada cifra sale de los microdatos oficiales publicados por el BCR y la ONEC.",
+    temas_t: "Temas", ver_todo: "Abrir el explorador",
+    kpi: {
+      hog_remesas: "de los hogares recibe remesas",
+      tic_internet: "de la población de 3 años o más usó internet en los últimos tres meses",
+      edu_alfabetismo: "de la población de 10 años o más no sabe leer y escribir",
+      viv_desocupadas: "de las viviendas particulares estaba desocupada",
+      emi_destino: "de quienes emigraron desde 2014 vive en Estados Unidos",
+      tra_desocupacion: "de la población económicamente activa estaba desocupada",
+    },
+    tema_menu: "Elige un tema",
+    cargando: "Cargando…", error: "No se pudieron cargar los datos.",
+    tema_claro: "Claro", tema_oscuro: "Oscuro",
+  },
+  en: {
+    inicio: "Home", explorar: "Explore", metodologia: "Methodology", acerca: "About",
+    tema: "Topic", indicador: "Indicator", mostrar: "Show", cruzar: "Break down by",
+    filtros: "Filter", departamento: "Department", municipio: "Municipality", area: "Area", sexo: "Sex",
+    edad: "Age", grado: "Degree of urbanization", todos: "All", todas: "All", ninguno: "No breakdown",
+    urbana: "Urban", rural: "Rural", pais: "El Salvador",
+    fuente: "Source", nota: "Note", universo: "Universe", descargar_vista: "Download CSV of this view",
+    descargar_cubo: "Download full table (CSV)", copiar_enlace: "Copy link", copiado: "Link copied",
+    vs_pais: "vs. national average", personas: "people", hogares: "households", viviendas: "dwellings",
+    emigrantes: "emigrants", fallecidos: "deaths",
+    por_mil: "per 1,000 residents", total: "Total", casos: "cases",
+    n_bajo: "Groups with fewer than 30 cases are not shown (—).",
+    sexo_jef: "Sex of household head", edad_jef: "Age of household head",
+    sexo_fall: "Sex of the deceased", edad_fall: "Age at death",
+    edad_emi: "Current age of emigrant", sexo_emi: "Sex of emigrant",
+    no_disp: "Not available for this indicator",
+    excluidos: (n) => `${n} cases with no answer or "don't know" are excluded.`,
+    mayor: (g, v) => `highest in ${g} (${v})`,
+    menor: (g, v) => `lowest in ${g} (${v})`,
+    dos: (a, va, b, vb, d) => `${a}: ${va}; ${b}: ${vb}. A gap of ${d}`,
+    mapa_titulo: "By department", mapa_sub: (c) => `Share: ${c}. Click a department to filter`,
+    mapa_sub_conteo: "Total by department. Click a department to filter",
+    mapa_sub_tasa: "Per 1,000 residents. Click a department to filter",
+    composicion: "Full breakdown", composicion_sub: "Distribution across all categories",
+    tabla: "Data table", piramide: "Population pyramid",
+    piramide_t: "El Salvador's population is young, but the base of the pyramid is already narrowing",
+    piramide_s: "Census population by five-year age group and sex, 2024",
+    hombres: "Men", mujeres: "Women",
+    portada_etq: "2024 Population and Housing Census",
+    portada_t: "people live in El Salvador according to the 2024 census",
+    portada_txt: "Explore the census results by topic and break them down by sex, age, area and territory. Every figure comes from the official microdata published by the BCR and ONEC.",
+    temas_t: "Topics", ver_todo: "Open the explorer",
+    kpi: {
+      hog_remesas: "of households receive remittances",
+      tic_internet: "of people aged 3+ used the internet in the last three months",
+      edu_alfabetismo: "of people aged 10+ cannot read and write",
+      viv_desocupadas: "of private dwellings were unoccupied",
+      emi_destino: "of people who emigrated since 2014 live in the United States",
+      tra_desocupacion: "of the economically active population was unemployed",
+    },
+    tema_menu: "Choose a topic",
+    cargando: "Loading…", error: "The data could not be loaded.",
+    tema_claro: "Light", tema_oscuro: "Dark",
+  },
+};
+
+// Formato de números: punto decimal y coma de miles (convención salvadoreña), signo menos tipográfico
+const MENOS = "−";
+export const fmtN = (n) => (n == null || isNaN(n) ? "—" : Math.round(n).toLocaleString("en-US").replace("-", MENOS));
+export const fmtPct = (p, dec = 1) => (p == null || isNaN(p) ? "—" : (p * 100).toFixed(dec).replace("-", MENOS) + "%");
+export const fmtPP = (d, lang) => {
+  if (d == null || isNaN(d)) return "—";
+  const v = (d * 100).toFixed(1);
+  const s = Number(v) > 0 ? "+" + v : Number(v) < 0 ? MENOS + v.slice(1) : "0";
+  return s + " pp";
+};
+export const fmtTasa = (x) => (x == null || isNaN(x) ? "—" : x.toFixed(1));

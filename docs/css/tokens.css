@@ -1,0 +1,28 @@
+/* El Salvador by Numbers — variables generadas a partir de tokens.json del manual de marca */
+:root {
+  --paper: #FFFFFF; --paper-izote: #F6F3EC; --paper-stripe: #F3F4F6;
+  --rule: #D5D8DD; --rule-strong: #15171C;
+  --ink: #15171C; --ink-muted: #4F555E; --ink-faint: #626870;
+  --azul: #0F47AF; --azul-soft: #E4ECFA; --on-azul: #FFFFFF;
+  --teja: #C8501A; --teja-text: #B4410E; --teja-soft: #FBE9DF; --on-teja: #FFFFFF;
+  --anil: #2A2F7A; --torogoz: #0B7484; --laurel: #2A7535; --maquilishuat: #B23A71;
+  --dorado: #E2A400; --gorro: #C8102E; --focus: #0F47AF;
+  --seq-1: #E4ECFA; --seq-2: #A9C1EE; --seq-3: #6A93DD; --seq-4: #2F63C4; --seq-5: #0F47AF; --seq-6: #0A2F75;
+  --font-sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "DM Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px;
+  --space-8: 32px; --space-12: 48px; --space-16: 64px;
+  --radius-0: 0; --radius-sm: 3px; --radius-md: 6px; --radius-pill: 999px;
+  --stroke-grid: 1px; --stroke-axis: 2px; --stroke-series: 3px; --stroke-series-thin: 1.5px;
+  --shadow-tooltip: 0 2px 8px rgba(21, 23, 28, 0.16);
+}
+[data-theme="dark"] {
+  --paper: #111317; --paper-izote: #191C22; --paper-stripe: #1A1D23;
+  --rule: #2E323A; --rule-strong: #EEF0F3;
+  --ink: #EEF0F3; --ink-muted: #B0B6BF; --ink-faint: #8E949E;
+  --azul: #4F86F0; --azul-soft: #18284A; --on-azul: #111317;
+  --teja: #E06A2E; --teja-text: #F08A52; --teja-soft: #3A2216; --on-teja: #111317;
+  --anil: #8C93E8; --torogoz: #3BB3C3; --laurel: #5DB36A; --maquilishuat: #EA86B4;
+  --dorado: #F2BC2E; --gorro: #F0566A; --focus: #7AA4F5;
+  --shadow-tooltip: 0 2px 8px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,2993 @@
+{
+ "fuente": {
+  "es": "BCR / ONEC, Censo de Población y Vivienda 2024",
+  "en": "BCR / ONEC, 2024 Population and Housing Census"
+ },
+ "temas": [
+  {
+   "id": "poblacion",
+   "es": "Población",
+   "en": "Population"
+  },
+  {
+   "id": "educacion",
+   "es": "Educación",
+   "en": "Education"
+  },
+  {
+   "id": "trabajo",
+   "es": "Trabajo",
+   "en": "Work"
+  },
+  {
+   "id": "tecnologia",
+   "es": "Tecnología",
+   "en": "Technology"
+  },
+  {
+   "id": "identidad",
+   "es": "Identidad y discapacidad",
+   "en": "Identity and disability"
+  },
+  {
+   "id": "migracion",
+   "es": "Migración y remesas",
+   "en": "Migration and remittances"
+  },
+  {
+   "id": "hogares",
+   "es": "Hogares",
+   "en": "Households"
+  },
+  {
+   "id": "equipamiento",
+   "es": "Equipamiento del hogar",
+   "en": "Household assets"
+  },
+  {
+   "id": "vivienda",
+   "es": "Vivienda y servicios",
+   "en": "Housing and services"
+  },
+  {
+   "id": "mortalidad",
+   "es": "Mortalidad",
+   "en": "Mortality"
+  }
+ ],
+ "indicadores": [
+  {
+   "id": "pob_total",
+   "tema": "poblacion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "conteo",
+   "titulo": {
+    "es": "Población censada",
+    "en": "Census population"
+   },
+   "universo": {
+    "es": "Toda la población censada",
+    "en": "Entire census population"
+   },
+   "cats": [
+    {
+     "es": "Personas",
+     "en": "People"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 6029976,
+   "n_excluidos": 0
+  },
+  {
+   "id": "pob_estado_familiar",
+   "tema": "poblacion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Estado familiar",
+    "en": "Marital status"
+   },
+   "universo": {
+    "es": "Personas de 15 años o más",
+    "en": "People aged 15 and over"
+   },
+   "cats": [
+    {
+     "es": "Casado(a)",
+     "en": "Married"
+    },
+    {
+     "es": "Acompañado(a)",
+     "en": "Cohabiting"
+    },
+    {
+     "es": "Separado(a)",
+     "en": "Separated"
+    },
+    {
+     "es": "Divorciado(a)",
+     "en": "Divorced"
+    },
+    {
+     "es": "Viudo(a)",
+     "en": "Widowed"
+    },
+    {
+     "es": "Soltero(a)",
+     "en": "Single"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 4731169,
+   "n_excluidos": 107055
+  },
+  {
+   "id": "pob_fecundidad",
+   "tema": "poblacion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Mujeres que han tenido al menos un hijo o hija",
+    "en": "Women who have had at least one child"
+   },
+   "universo": {
+    "es": "Mujeres de 15 a 49 años",
+    "en": "Women aged 15 to 49"
+   },
+   "cats": [
+    {
+     "es": "Ha tenido hijos",
+     "en": "Has had children"
+    },
+    {
+     "es": "No ha tenido hijos",
+     "en": "Has not had children"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1671535,
+   "n_excluidos": 39418
+  },
+  {
+   "id": "edu_alfabetismo",
+   "tema": "educacion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Analfabetismo",
+    "en": "Illiteracy"
+   },
+   "universo": {
+    "es": "Personas de 10 años o más",
+    "en": "People aged 10 and over"
+   },
+   "cats": [
+    {
+     "es": "No sabe leer y escribir",
+     "en": "Cannot read and write"
+    },
+    {
+     "es": "Sabe leer y escribir",
+     "en": "Can read and write"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5204917,
+   "n_excluidos": 181668
+  },
+  {
+   "id": "edu_asistencia",
+   "tema": "educacion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Asistencia a un centro educativo",
+    "en": "School attendance"
+   },
+   "universo": {
+    "es": "Personas de 5 a 24 años",
+    "en": "People aged 5 to 24"
+   },
+   "cats": [
+    {
+     "es": "Asiste",
+     "en": "Attends"
+    },
+    {
+     "es": "No asiste",
+     "en": "Does not attend"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1886274,
+   "n_excluidos": 42060
+  },
+  {
+   "id": "edu_nivel",
+   "tema": "educacion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Nivel educativo más alto aprobado",
+    "en": "Highest level of education completed"
+   },
+   "universo": {
+    "es": "Personas de 25 años o más",
+    "en": "People aged 25 and over"
+   },
+   "cats": [
+    {
+     "es": "Ninguno o preescolar",
+     "en": "None or preschool"
+    },
+    {
+     "es": "Básica, 1.° a 6.° grado",
+     "en": "Primary, grades 1–6"
+    },
+    {
+     "es": "Básica, 7.° a 9.° grado",
+     "en": "Lower secondary, grades 7–9"
+    },
+    {
+     "es": "Bachillerato",
+     "en": "High school"
+    },
+    {
+     "es": "Técnico",
+     "en": "Technical"
+    },
+    {
+     "es": "Universitario",
+     "en": "University"
+    },
+    {
+     "es": "Posgrado",
+     "en": "Postgraduate"
+    }
+   ],
+   "destacada": 5,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 3770469,
+   "n_excluidos": 143257
+  },
+  {
+   "id": "tra_participacion",
+   "tema": "trabajo",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Participación en la fuerza de trabajo",
+    "en": "Labor force participation"
+   },
+   "universo": {
+    "es": "Personas de 10 años o más",
+    "en": "People aged 10 and over"
+   },
+   "cats": [
+    {
+     "es": "Económicamente activa",
+     "en": "Economically active"
+    },
+    {
+     "es": "Económicamente inactiva",
+     "en": "Economically inactive"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5204917,
+   "n_excluidos": 70434
+  },
+  {
+   "id": "tra_desocupacion",
+   "tema": "trabajo",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Desocupación",
+    "en": "Unemployment"
+   },
+   "universo": {
+    "es": "Población económicamente activa",
+    "en": "Economically active population"
+   },
+   "cats": [
+    {
+     "es": "Desocupada",
+     "en": "Unemployed"
+    },
+    {
+     "es": "Ocupada",
+     "en": "Employed"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 2696939,
+   "n_excluidos": 0
+  },
+  {
+   "id": "tra_categoria",
+   "tema": "trabajo",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Posición en el trabajo",
+    "en": "Employment status"
+   },
+   "universo": {
+    "es": "Población ocupada",
+    "en": "Employed population"
+   },
+   "cats": [
+    {
+     "es": "Empleado sector privado",
+     "en": "Private-sector employee"
+    },
+    {
+     "es": "Cuenta propia",
+     "en": "Self-employed"
+    },
+    {
+     "es": "Empleado sector público",
+     "en": "Public-sector employee"
+    },
+    {
+     "es": "Empleador",
+     "en": "Employer"
+    },
+    {
+     "es": "Empleado doméstico",
+     "en": "Domestic worker"
+    },
+    {
+     "es": "Trabajador sin sueldo",
+     "en": "Unpaid worker"
+    },
+    {
+     "es": "Otros",
+     "en": "Other"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 2575293,
+   "n_excluidos": 23264
+  },
+  {
+   "id": "tra_inactividad",
+   "tema": "trabajo",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Razón de inactividad",
+    "en": "Reason for economic inactivity"
+   },
+   "universo": {
+    "es": "Población económicamente inactiva",
+    "en": "Economically inactive population"
+   },
+   "cats": [
+    {
+     "es": "Tareas del hogar",
+     "en": "Housework"
+    },
+    {
+     "es": "Estudia",
+     "en": "Studying"
+    },
+    {
+     "es": "Cuida a familiares sin pago",
+     "en": "Unpaid family care"
+    },
+    {
+     "es": "Jubilado o pensionado",
+     "en": "Retired or pensioner"
+    },
+    {
+     "es": "Vive de rentas",
+     "en": "Lives on rental or investment income"
+    },
+    {
+     "es": "Otra situación",
+     "en": "Other"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 2437544,
+   "n_excluidos": 38779
+  },
+  {
+   "id": "tic_internet",
+   "tema": "tecnologia",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Uso de internet en los últimos tres meses",
+    "en": "Internet use in the last three months"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Sí usó",
+     "en": "Used"
+    },
+    {
+     "es": "No usó",
+     "en": "Did not use"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 197619
+  },
+  {
+   "id": "tic_smartphone",
+   "tema": "tecnologia",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Uso de teléfono inteligente en los últimos tres meses",
+    "en": "Smartphone use in the last three months"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Sí usó",
+     "en": "Used"
+    },
+    {
+     "es": "No usó",
+     "en": "Did not use"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 193935
+  },
+  {
+   "id": "tic_tablet",
+   "tema": "tecnologia",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Uso de tablet en los últimos tres meses",
+    "en": "Tablet use in the last three months"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Sí usó",
+     "en": "Used"
+    },
+    {
+     "es": "No usó",
+     "en": "Did not use"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 208949
+  },
+  {
+   "id": "tic_computadora",
+   "tema": "tecnologia",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Uso de computadora en los últimos tres meses",
+    "en": "Computer use in the last three months"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Sí usó (escritorio o laptop)",
+     "en": "Used (desktop or laptop)"
+    },
+    {
+     "es": "No usó",
+     "en": "Did not use"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 205638
+  },
+  {
+   "id": "tic_ingles",
+   "tema": "tecnologia",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Habla inglés",
+    "en": "Speaks English"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Habla inglés",
+     "en": "Speaks English"
+    },
+    {
+     "es": "No habla inglés",
+     "en": "Does not speak English"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 184460
+  },
+  {
+   "id": "id_indigena",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Población que se considera de un pueblo indígena",
+    "en": "People who identify with an Indigenous people"
+   },
+   "universo": {
+    "es": "Toda la población con información",
+    "en": "Entire population with data"
+   },
+   "cats": [
+    {
+     "es": "Se considera indígena",
+     "en": "Identifies as Indigenous"
+    },
+    {
+     "es": "No",
+     "en": "No"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 6029976,
+   "n_excluidos": 231062
+  },
+  {
+   "id": "id_pueblo",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Pueblo indígena de pertenencia",
+    "en": "Indigenous people of belonging"
+   },
+   "universo": {
+    "es": "Personas que se consideran de un pueblo indígena",
+    "en": "People who identify as Indigenous"
+   },
+   "cats": [
+    {
+     "es": "Nahua Pipil",
+     "en": "Nahua Pipil"
+    },
+    {
+     "es": "Lenca",
+     "en": "Lenca"
+    },
+    {
+     "es": "Kakawira (Cacaopera)",
+     "en": "Kakawira (Cacaopera)"
+    },
+    {
+     "es": "Maya (Chortí o Pocomam)",
+     "en": "Maya (Ch'orti' or Poqomam)"
+    },
+    {
+     "es": "Otro pueblo",
+     "en": "Other people"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 68148,
+   "n_excluidos": 8605
+  },
+  {
+   "id": "id_afro",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Población afrodescendiente",
+    "en": "Afro-descendant population"
+   },
+   "universo": {
+    "es": "Toda la población con información",
+    "en": "Entire population with data"
+   },
+   "cats": [
+    {
+     "es": "Se reconoce afrodescendiente",
+     "en": "Identifies as Afro-descendant"
+    },
+    {
+     "es": "No",
+     "en": "No"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 6029976,
+   "n_excluidos": 221604
+  },
+  {
+   "id": "id_discapacidad",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Personas con discapacidad",
+    "en": "People with disabilities"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Con al menos una limitación severa",
+     "en": "At least one severe limitation"
+    },
+    {
+     "es": "Sin limitación severa",
+     "en": "No severe limitation"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 184460
+  },
+  {
+   "id": "dis_caminar",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Dificultad para caminar o subir gradas",
+    "en": "Difficulty walking or climbing steps"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Ninguna dificultad",
+     "en": "No difficulty"
+    },
+    {
+     "es": "Alguna dificultad",
+     "en": "Some difficulty"
+    },
+    {
+     "es": "Mucha dificultad",
+     "en": "A lot of difficulty"
+    },
+    {
+     "es": "No puede hacerlo",
+     "en": "Cannot do it at all"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 188436
+  },
+  {
+   "id": "dis_ver",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Dificultad para ver",
+    "en": "Difficulty seeing"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Ninguna dificultad",
+     "en": "No difficulty"
+    },
+    {
+     "es": "Alguna dificultad",
+     "en": "Some difficulty"
+    },
+    {
+     "es": "Mucha dificultad",
+     "en": "A lot of difficulty"
+    },
+    {
+     "es": "No puede hacerlo",
+     "en": "Cannot do it at all"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 188495
+  },
+  {
+   "id": "dis_oir",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Dificultad para oír",
+    "en": "Difficulty hearing"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Ninguna dificultad",
+     "en": "No difficulty"
+    },
+    {
+     "es": "Alguna dificultad",
+     "en": "Some difficulty"
+    },
+    {
+     "es": "Mucha dificultad",
+     "en": "A lot of difficulty"
+    },
+    {
+     "es": "No puede hacerlo",
+     "en": "Cannot do it at all"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 188499
+  },
+  {
+   "id": "dis_recordar",
+   "tema": "identidad",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Dificultad para recordar o concentrarse",
+    "en": "Difficulty remembering or concentrating"
+   },
+   "universo": {
+    "es": "Personas de 3 años o más",
+    "en": "People aged 3 and over"
+   },
+   "cats": [
+    {
+     "es": "Ninguna dificultad",
+     "en": "No difficulty"
+    },
+    {
+     "es": "Alguna dificultad",
+     "en": "Some difficulty"
+    },
+    {
+     "es": "Mucha dificultad",
+     "en": "A lot of difficulty"
+    },
+    {
+     "es": "No puede hacerlo",
+     "en": "Cannot do it at all"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 5819519,
+   "n_excluidos": 188482
+  },
+  {
+   "id": "mig_nacimiento",
+   "tema": "migracion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Lugar de nacimiento",
+    "en": "Place of birth"
+   },
+   "universo": {
+    "es": "Toda la población con información",
+    "en": "Entire population with data"
+   },
+   "cats": [
+    {
+     "es": "En el mismo municipio",
+     "en": "Same municipality"
+    },
+    {
+     "es": "En otro municipio del país",
+     "en": "Another municipality"
+    },
+    {
+     "es": "En otro país",
+     "en": "Another country"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 6029976,
+   "n_excluidos": 275328
+  },
+  {
+   "id": "mig_2019",
+   "tema": "migracion",
+   "base": "poblacion",
+   "unidad": "personas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Lugar de residencia en mayo de 2019",
+    "en": "Place of residence in May 2019"
+   },
+   "universo": {
+    "es": "Personas de 5 años o más",
+    "en": "People aged 5 and over"
+   },
+   "cats": [
+    {
+     "es": "En el mismo municipio",
+     "en": "Same municipality"
+    },
+    {
+     "es": "En otro municipio del país",
+     "en": "Another municipality"
+    },
+    {
+     "es": "En otro país",
+     "en": "Another country"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 5656743,
+   "n_excluidos": 203025
+  },
+  {
+   "id": "hog_remesas",
+   "tema": "migracion",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares que reciben remesas",
+    "en": "Households that receive remittances"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Recibe remesas",
+     "en": "Receives remittances"
+    },
+    {
+     "es": "No recibe",
+     "en": "Does not receive"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 0
+  },
+  {
+   "id": "hog_emigrante",
+   "tema": "migracion",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con al menos un emigrante desde 2014",
+    "en": "Households with at least one emigrant since 2014"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Con emigrante",
+     "en": "With an emigrant"
+    },
+    {
+     "es": "Sin emigrante",
+     "en": "Without an emigrant"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 0
+  },
+  {
+   "id": "emi_destino",
+   "tema": "migracion",
+   "base": "emigracion",
+   "unidad": "emigrantes",
+   "tipo": "pct",
+   "titulo": {
+    "es": "País de residencia de quienes emigraron",
+    "en": "Country of residence of emigrants"
+   },
+   "universo": {
+    "es": "Personas que emigraron entre 2014 y 2024",
+    "en": "People who emigrated between 2014 and 2024"
+   },
+   "cats": [
+    {
+     "es": "Estados Unidos",
+     "en": "United States"
+    },
+    {
+     "es": "España",
+     "en": "Spain"
+    },
+    {
+     "es": "Italia",
+     "en": "Italy"
+    },
+    {
+     "es": "México",
+     "en": "Mexico"
+    },
+    {
+     "es": "Canadá",
+     "en": "Canada"
+    },
+    {
+     "es": "Centroamérica",
+     "en": "Central America"
+    },
+    {
+     "es": "Otro país",
+     "en": "Other country"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": true,
+   "n_universo": 226808,
+   "n_excluidos": 0
+  },
+  {
+   "id": "emi_causa",
+   "tema": "migracion",
+   "base": "emigracion",
+   "unidad": "emigrantes",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Razón para emigrar",
+    "en": "Reason for emigrating"
+   },
+   "universo": {
+    "es": "Personas que emigraron entre 2014 y 2024",
+    "en": "People who emigrated between 2014 and 2024"
+   },
+   "cats": [
+    {
+     "es": "Buscar trabajo",
+     "en": "Looking for work"
+    },
+    {
+     "es": "Reunirse con la familia",
+     "en": "Family reunification"
+    },
+    {
+     "es": "Inseguridad o violencia",
+     "en": "Insecurity or violence"
+    },
+    {
+     "es": "Estudio",
+     "en": "Study"
+    },
+    {
+     "es": "Oferta de trabajo",
+     "en": "Job offer"
+    },
+    {
+     "es": "Se casó o acompañó",
+     "en": "Marriage or partnership"
+    },
+    {
+     "es": "Desastres naturales",
+     "en": "Natural disasters"
+    },
+    {
+     "es": "Deportación",
+     "en": "Deportation"
+    },
+    {
+     "es": "Otra causa",
+     "en": "Other reason"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": true,
+   "n_universo": 226808,
+   "n_excluidos": 0
+  },
+  {
+   "id": "emi_anio",
+   "tema": "migracion",
+   "base": "emigracion",
+   "unidad": "emigrantes",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Año en que emigraron",
+    "en": "Year of emigration"
+   },
+   "universo": {
+    "es": "Personas que emigraron entre 2014 y 2024",
+    "en": "People who emigrated between 2014 and 2024"
+   },
+   "cats": [
+    {
+     "es": "2014",
+     "en": "2014"
+    },
+    {
+     "es": "2015",
+     "en": "2015"
+    },
+    {
+     "es": "2016",
+     "en": "2016"
+    },
+    {
+     "es": "2017",
+     "en": "2017"
+    },
+    {
+     "es": "2018",
+     "en": "2018"
+    },
+    {
+     "es": "2019",
+     "en": "2019"
+    },
+    {
+     "es": "2020",
+     "en": "2020"
+    },
+    {
+     "es": "2021",
+     "en": "2021"
+    },
+    {
+     "es": "2022",
+     "en": "2022"
+    },
+    {
+     "es": "2023",
+     "en": "2023"
+    },
+    {
+     "es": "2024",
+     "en": "2024"
+    }
+   ],
+   "destacada": 8,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": true,
+   "n_universo": 226808,
+   "n_excluidos": 0
+  },
+  {
+   "id": "hog_tipo",
+   "tema": "hogares",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Tipo de hogar",
+    "en": "Household type"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Nuclear",
+     "en": "Nuclear"
+    },
+    {
+     "es": "Extenso",
+     "en": "Extended"
+    },
+    {
+     "es": "Unipersonal",
+     "en": "One person"
+    },
+    {
+     "es": "Monoparental",
+     "en": "Single parent"
+    },
+    {
+     "es": "Pareja sola",
+     "en": "Couple only"
+    }
+   ],
+   "destacada": 3,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 0
+  },
+  {
+   "id": "hog_tamano",
+   "tema": "hogares",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Número de personas en el hogar",
+    "en": "Household size"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "1 persona",
+     "en": "1 person"
+    },
+    {
+     "es": "2",
+     "en": "2"
+    },
+    {
+     "es": "3",
+     "en": "3"
+    },
+    {
+     "es": "4",
+     "en": "4"
+    },
+    {
+     "es": "5",
+     "en": "5"
+    },
+    {
+     "es": "6 o más",
+     "en": "6 or more"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 0
+  },
+  {
+   "id": "hog_fallecido",
+   "tema": "mortalidad",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con un fallecido en los últimos 12 meses",
+    "en": "Households with a death in the last 12 months"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Con fallecido",
+     "en": "With a death"
+    },
+    {
+     "es": "Sin fallecido",
+     "en": "Without a death"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 0
+  },
+  {
+   "id": "eq_internet",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con internet residencial",
+    "en": "Households with home internet"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36611
+  },
+  {
+   "id": "eq_computadora",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con computadora o laptop",
+    "en": "Households with a computer or laptop"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36610
+  },
+  {
+   "id": "eq_celular",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con teléfono celular",
+    "en": "Households with a mobile phone"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36610
+  },
+  {
+   "id": "eq_refri",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con refrigeradora",
+    "en": "Households with a refrigerator"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36608
+  },
+  {
+   "id": "eq_lavadora",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con lavadora de ropa",
+    "en": "Households with a washing machine"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36609
+  },
+  {
+   "id": "eq_microondas",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con horno microondas",
+    "en": "Households with a microwave"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36610
+  },
+  {
+   "id": "eq_ac",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con aire acondicionado",
+    "en": "Households with air conditioning"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36609
+  },
+  {
+   "id": "eq_tv",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con televisor",
+    "en": "Households with a TV"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36610
+  },
+  {
+   "id": "eq_cable",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con TV por cable o satelital",
+    "en": "Households with cable or satellite TV"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36611
+  },
+  {
+   "id": "eq_streaming",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con suscripción a plataformas de entretenimiento",
+    "en": "Households with a streaming subscription"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36612
+  },
+  {
+   "id": "eq_auto",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con automóvil",
+    "en": "Households with a car"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36612
+  },
+  {
+   "id": "eq_moto",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con motocicleta",
+    "en": "Households with a motorcycle"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36613
+  },
+  {
+   "id": "eq_bici",
+   "tema": "equipamiento",
+   "base": "hogares",
+   "unidad": "hogares",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Hogares con bicicleta como transporte",
+    "en": "Households with a bicycle for transport"
+   },
+   "universo": {
+    "es": "Hogares particulares",
+    "en": "Private households"
+   },
+   "cats": [
+    {
+     "es": "Tiene",
+     "en": "Has it"
+    },
+    {
+     "es": "No tiene",
+     "en": "Does not have it"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1920668,
+   "n_excluidos": 36612
+  },
+  {
+   "id": "viv_desocupadas",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Viviendas desocupadas",
+    "en": "Unoccupied dwellings"
+   },
+   "universo": {
+    "es": "Todas las viviendas particulares",
+    "en": "All private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Desocupada",
+     "en": "Unoccupied"
+    },
+    {
+     "es": "Ocupada",
+     "en": "Occupied"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 2268267,
+   "n_excluidos": 0
+  },
+  {
+   "id": "viv_agua",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Agua por tubería",
+    "en": "Piped water"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Dentro de la vivienda",
+     "en": "Inside the dwelling"
+    },
+    {
+     "es": "Solo en el patio o terreno",
+     "en": "In the yard only"
+    },
+    {
+     "es": "No tiene",
+     "en": "None"
+    }
+   ],
+   "destacada": 2,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": true,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 16543
+  },
+  {
+   "id": "viv_fuente_agua",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Principal fuente de agua",
+    "en": "Main water source"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "ANDA",
+     "en": "ANDA (public utility)"
+    },
+    {
+     "es": "Sistema comunal",
+     "en": "Community system"
+    },
+    {
+     "es": "Empresa privada",
+     "en": "Private company"
+    },
+    {
+     "es": "Pozo",
+     "en": "Well"
+    },
+    {
+     "es": "Chorro público o vecino",
+     "en": "Public tap or neighbor"
+    },
+    {
+     "es": "Ojo de agua, río o quebrada",
+     "en": "Spring, river or stream"
+    },
+    {
+     "es": "Camión o pipa",
+     "en": "Water truck"
+    },
+    {
+     "es": "Lluvia u otra",
+     "en": "Rain or other"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 25987
+  },
+  {
+   "id": "viv_sanitario",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Servicio sanitario",
+    "en": "Toilet facility"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Inodoro a alcantarillado",
+     "en": "Toilet to sewer"
+    },
+    {
+     "es": "Inodoro a fosa séptica",
+     "en": "Toilet to septic tank"
+    },
+    {
+     "es": "Inodoro a biodigestor",
+     "en": "Toilet to biodigester"
+    },
+    {
+     "es": "Letrina",
+     "en": "Latrine"
+    },
+    {
+     "es": "No dispone",
+     "en": "None"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 19325
+  },
+  {
+   "id": "viv_energia",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Fuente de energía eléctrica",
+    "en": "Source of electricity"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Red pública",
+     "en": "Public grid"
+    },
+    {
+     "es": "Paneles solares",
+     "en": "Solar panels"
+    },
+    {
+     "es": "Conexión del vecino",
+     "en": "Neighbor's connection"
+    },
+    {
+     "es": "Otra fuente",
+     "en": "Other source"
+    },
+    {
+     "es": "No dispone",
+     "en": "None"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 17999
+  },
+  {
+   "id": "viv_cocina",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Combustible para cocinar",
+    "en": "Cooking fuel"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Gas LP",
+     "en": "LPG"
+    },
+    {
+     "es": "Leña",
+     "en": "Firewood"
+    },
+    {
+     "es": "Electricidad",
+     "en": "Electricity"
+    },
+    {
+     "es": "Carbón",
+     "en": "Charcoal"
+    }
+   ],
+   "destacada": 1,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 40385
+  },
+  {
+   "id": "viv_basura",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Eliminación de la basura",
+    "en": "Garbage disposal"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Recolección municipal",
+     "en": "Municipal collection"
+    },
+    {
+     "es": "Contenedores",
+     "en": "Containers"
+    },
+    {
+     "es": "La queman",
+     "en": "Burned"
+    },
+    {
+     "es": "La entierran",
+     "en": "Buried"
+    },
+    {
+     "es": "Calle, barranca, río o mar",
+     "en": "Street, ravine, river or sea"
+    },
+    {
+     "es": "Otra forma",
+     "en": "Other"
+    }
+   ],
+   "destacada": 2,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 16551
+  },
+  {
+   "id": "viv_pared",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Material de las paredes",
+    "en": "Wall material"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Bloque, ladrillo o concreto",
+     "en": "Block, brick or concrete"
+    },
+    {
+     "es": "Adobe",
+     "en": "Adobe"
+    },
+    {
+     "es": "Bahareque",
+     "en": "Wattle and daub"
+    },
+    {
+     "es": "Lámina metálica",
+     "en": "Metal sheet"
+    },
+    {
+     "es": "Madera",
+     "en": "Wood"
+    },
+    {
+     "es": "Otros materiales",
+     "en": "Other materials"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 17376
+  },
+  {
+   "id": "viv_piso",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Material del piso",
+    "en": "Floor material"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Cerámica",
+     "en": "Ceramic tile"
+    },
+    {
+     "es": "Cemento o ladrillo de cemento",
+     "en": "Cement or cement tile"
+    },
+    {
+     "es": "Ladrillo de barro",
+     "en": "Clay tile"
+    },
+    {
+     "es": "Madera",
+     "en": "Wood"
+    },
+    {
+     "es": "Tierra",
+     "en": "Dirt"
+    },
+    {
+     "es": "Otro",
+     "en": "Other"
+    }
+   ],
+   "destacada": 4,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 16840
+  },
+  {
+   "id": "viv_techo",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Material del techo",
+    "en": "Roof material"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Lámina metálica",
+     "en": "Metal sheet"
+    },
+    {
+     "es": "Duralita (fibrocemento)",
+     "en": "Fiber cement"
+    },
+    {
+     "es": "Teja",
+     "en": "Clay tile"
+    },
+    {
+     "es": "Losa de concreto",
+     "en": "Concrete slab"
+    },
+    {
+     "es": "Otros materiales",
+     "en": "Other materials"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 17071
+  },
+  {
+   "id": "viv_tenencia",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Tenencia de la vivienda",
+    "en": "Housing tenure"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Propia, pagada",
+     "en": "Owned outright"
+    },
+    {
+     "es": "Propia, pagándose",
+     "en": "Owned with mortgage"
+    },
+    {
+     "es": "Alquilada",
+     "en": "Rented"
+    },
+    {
+     "es": "Prestada o cedida",
+     "en": "Lent or provided"
+    },
+    {
+     "es": "Otra",
+     "en": "Other"
+    }
+   ],
+   "destacada": 2,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 18912
+  },
+  {
+   "id": "viv_tipo",
+   "tema": "vivienda",
+   "base": "viviendas",
+   "unidad": "viviendas",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Tipo de vivienda",
+    "en": "Dwelling type"
+   },
+   "universo": {
+    "es": "Viviendas particulares ocupadas",
+    "en": "Occupied private dwellings"
+   },
+   "cats": [
+    {
+     "es": "Casa independiente",
+     "en": "Detached house"
+    },
+    {
+     "es": "Apartamento",
+     "en": "Apartment"
+    },
+    {
+     "es": "Cuarto en casa o mesón",
+     "en": "Room in a house or tenement"
+    },
+    {
+     "es": "Rancho, champa u otra precaria",
+     "en": "Hut, shack or other makeshift"
+    }
+   ],
+   "destacada": 3,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 1809226,
+   "n_excluidos": 0
+  },
+  {
+   "id": "mor_total",
+   "tema": "mortalidad",
+   "base": "mortalidad",
+   "unidad": "fallecidos",
+   "tipo": "conteo",
+   "titulo": {
+    "es": "Personas fallecidas en los 12 meses previos al censo",
+    "en": "Deaths in the 12 months before the census"
+   },
+   "universo": {
+    "es": "Miembros de hogares particulares fallecidos",
+    "en": "Deceased members of private households"
+   },
+   "cats": [
+    {
+     "es": "Fallecidos",
+     "en": "Deaths"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": true,
+   "n_universo": 63267,
+   "n_excluidos": 0
+  },
+  {
+   "id": "mor_externa",
+   "tema": "mortalidad",
+   "base": "mortalidad",
+   "unidad": "fallecidos",
+   "tipo": "pct",
+   "titulo": {
+    "es": "Muertes por accidente, homicidio o suicidio",
+    "en": "Deaths from accidents, homicide or suicide"
+   },
+   "universo": {
+    "es": "Personas fallecidas en los 12 meses previos",
+    "en": "Deaths in the previous 12 months"
+   },
+   "cats": [
+    {
+     "es": "Accidente, homicidio o suicidio",
+     "en": "Accident, homicide or suicide"
+    },
+    {
+     "es": "Otra causa",
+     "en": "Other cause"
+    }
+   ],
+   "destacada": 0,
+   "dims": [
+    "m",
+    "g",
+    "s",
+    "e"
+   ],
+   "orden_natural": false,
+   "tasa": false,
+   "n_universo": 63267,
+   "n_excluidos": 0
+  }
+ ],
+ "departamentos": [
+  {
+   "cod": 1,
+   "nombre": "Ahuachapán",
+   "abr": "AH"
+  },
+  {
+   "cod": 2,
+   "nombre": "Santa Ana",
+   "abr": "SA"
+  },
+  {
+   "cod": 3,
+   "nombre": "Sonsonate",
+   "abr": "SO"
+  },
+  {
+   "cod": 4,
+   "nombre": "Chalatenango",
+   "abr": "CH"
+  },
+  {
+   "cod": 5,
+   "nombre": "La Libertad",
+   "abr": "LI"
+  },
+  {
+   "cod": 6,
+   "nombre": "San Salvador",
+   "abr": "SS"
+  },
+  {
+   "cod": 7,
+   "nombre": "Cuscatlán",
+   "abr": "CU"
+  },
+  {
+   "cod": 8,
+   "nombre": "La Paz",
+   "abr": "PA"
+  },
+  {
+   "cod": 9,
+   "nombre": "Cabañas",
+   "abr": "CA"
+  },
+  {
+   "cod": 10,
+   "nombre": "San Vicente",
+   "abr": "SV"
+  },
+  {
+   "cod": 11,
+   "nombre": "Usulután",
+   "abr": "US"
+  },
+  {
+   "cod": 12,
+   "nombre": "San Miguel",
+   "abr": "SM"
+  },
+  {
+   "cod": 13,
+   "nombre": "Morazán",
+   "abr": "MO"
+  },
+  {
+   "cod": 14,
+   "nombre": "La Unión",
+   "abr": "UN"
+  }
+ ],
+ "municipios": [
+  {
+   "cod": 101,
+   "depto": 1,
+   "es": "Ahuachapán Centro",
+   "en": "Ahuachapán Central"
+  },
+  {
+   "cod": 102,
+   "depto": 1,
+   "es": "Ahuachapán Norte",
+   "en": "Ahuachapán North"
+  },
+  {
+   "cod": 103,
+   "depto": 1,
+   "es": "Ahuachapán Sur",
+   "en": "Ahuachapán South"
+  },
+  {
+   "cod": 201,
+   "depto": 2,
+   "es": "Santa Ana Centro",
+   "en": "Santa Ana Central"
+  },
+  {
+   "cod": 202,
+   "depto": 2,
+   "es": "Santa Ana Este",
+   "en": "Santa Ana East"
+  },
+  {
+   "cod": 203,
+   "depto": 2,
+   "es": "Santa Ana Norte",
+   "en": "Santa Ana North"
+  },
+  {
+   "cod": 204,
+   "depto": 2,
+   "es": "Santa Ana Oeste",
+   "en": "Santa Ana West"
+  },
+  {
+   "cod": 301,
+   "depto": 3,
+   "es": "Sonsonate Centro",
+   "en": "Sonsonate Central"
+  },
+  {
+   "cod": 302,
+   "depto": 3,
+   "es": "Sonsonate Este",
+   "en": "Sonsonate East"
+  },
+  {
+   "cod": 303,
+   "depto": 3,
+   "es": "Sonsonate Norte",
+   "en": "Sonsonate North"
+  },
+  {
+   "cod": 304,
+   "depto": 3,
+   "es": "Sonsonate Oeste",
+   "en": "Sonsonate West"
+  },
+  {
+   "cod": 401,
+   "depto": 4,
+   "es": "Chalatenango Centro",
+   "en": "Chalatenango Central"
+  },
+  {
+   "cod": 402,
+   "depto": 4,
+   "es": "Chalatenango Norte",
+   "en": "Chalatenango North"
+  },
+  {
+   "cod": 403,
+   "depto": 4,
+   "es": "Chalatenango Sur",
+   "en": "Chalatenango South"
+  },
+  {
+   "cod": 501,
+   "depto": 5,
+   "es": "La Libertad Centro",
+   "en": "La Libertad Central"
+  },
+  {
+   "cod": 502,
+   "depto": 5,
+   "es": "La Libertad Costa",
+   "en": "La Libertad Coast"
+  },
+  {
+   "cod": 503,
+   "depto": 5,
+   "es": "La Libertad Este",
+   "en": "La Libertad East"
+  },
+  {
+   "cod": 504,
+   "depto": 5,
+   "es": "La Libertad Norte",
+   "en": "La Libertad North"
+  },
+  {
+   "cod": 505,
+   "depto": 5,
+   "es": "La Libertad Oeste",
+   "en": "La Libertad West"
+  },
+  {
+   "cod": 506,
+   "depto": 5,
+   "es": "La Libertad Sur",
+   "en": "La Libertad South"
+  },
+  {
+   "cod": 601,
+   "depto": 6,
+   "es": "San Salvador Centro",
+   "en": "San Salvador Central"
+  },
+  {
+   "cod": 602,
+   "depto": 6,
+   "es": "San Salvador Este",
+   "en": "San Salvador East"
+  },
+  {
+   "cod": 603,
+   "depto": 6,
+   "es": "San Salvador Norte",
+   "en": "San Salvador North"
+  },
+  {
+   "cod": 604,
+   "depto": 6,
+   "es": "San Salvador Oeste",
+   "en": "San Salvador West"
+  },
+  {
+   "cod": 605,
+   "depto": 6,
+   "es": "San Salvador Sur",
+   "en": "San Salvador South"
+  },
+  {
+   "cod": 701,
+   "depto": 7,
+   "es": "Cuscatlán Norte",
+   "en": "Cuscatlán North"
+  },
+  {
+   "cod": 702,
+   "depto": 7,
+   "es": "Cuscatlán Sur",
+   "en": "Cuscatlán South"
+  },
+  {
+   "cod": 801,
+   "depto": 8,
+   "es": "La Paz Centro",
+   "en": "La Paz Central"
+  },
+  {
+   "cod": 802,
+   "depto": 8,
+   "es": "La Paz Este",
+   "en": "La Paz East"
+  },
+  {
+   "cod": 803,
+   "depto": 8,
+   "es": "La Paz Oeste",
+   "en": "La Paz West"
+  },
+  {
+   "cod": 901,
+   "depto": 9,
+   "es": "Cabañas Este",
+   "en": "Cabañas East"
+  },
+  {
+   "cod": 902,
+   "depto": 9,
+   "es": "Cabañas Oeste",
+   "en": "Cabañas West"
+  },
+  {
+   "cod": 1001,
+   "depto": 10,
+   "es": "San Vicente Norte",
+   "en": "San Vicente North"
+  },
+  {
+   "cod": 1002,
+   "depto": 10,
+   "es": "San Vicente Sur",
+   "en": "San Vicente South"
+  },
+  {
+   "cod": 1101,
+   "depto": 11,
+   "es": "Usulután Este",
+   "en": "Usulután East"
+  },
+  {
+   "cod": 1102,
+   "depto": 11,
+   "es": "Usulután Norte",
+   "en": "Usulután North"
+  },
+  {
+   "cod": 1103,
+   "depto": 11,
+   "es": "Usulután Oeste",
+   "en": "Usulután West"
+  },
+  {
+   "cod": 1201,
+   "depto": 12,
+   "es": "San Miguel Centro",
+   "en": "San Miguel Central"
+  },
+  {
+   "cod": 1202,
+   "depto": 12,
+   "es": "San Miguel Norte",
+   "en": "San Miguel North"
+  },
+  {
+   "cod": 1203,
+   "depto": 12,
+   "es": "San Miguel Oeste",
+   "en": "San Miguel West"
+  },
+  {
+   "cod": 1301,
+   "depto": 13,
+   "es": "Morazán Norte",
+   "en": "Morazán North"
+  },
+  {
+   "cod": 1302,
+   "depto": 13,
+   "es": "Morazán Sur",
+   "en": "Morazán South"
+  },
+  {
+   "cod": 1401,
+   "depto": 14,
+   "es": "La Unión Norte",
+   "en": "La Unión North"
+  },
+  {
+   "cod": 1402,
+   "depto": 14,
+   "es": "La Unión Sur",
+   "en": "La Unión South"
+  },
+  {
+   "cod": 1501,
+   "depto": 15,
+   "es": "Viviendas colectivas sin ubicación",
+   "en": "Group quarters without location"
+  }
+ ],
+ "grados": [
+  {
+   "cod": 1,
+   "es": "Zonas rurales",
+   "en": "Rural areas",
+   "area": "rural"
+  },
+  {
+   "cod": 2,
+   "es": "Localidades y zonas semidensas",
+   "en": "Towns and semi-dense areas",
+   "area": "urbana"
+  },
+  {
+   "cod": 3,
+   "es": "Ciudades",
+   "en": "Cities",
+   "area": "urbana"
+  }
+ ],
+ "sexos": [
+  {
+   "cod": 1,
+   "es": "Hombres",
+   "en": "Men"
+  },
+  {
+   "cod": 2,
+   "es": "Mujeres",
+   "en": "Women"
+  }
+ ],
+ "edades": [
+  {
+   "cod": 0,
+   "es": "0–9",
+   "en": "0–9"
+  },
+  {
+   "cod": 1,
+   "es": "10–17",
+   "en": "10–17"
+  },
+  {
+   "cod": 2,
+   "es": "18–29",
+   "en": "18–29"
+  },
+  {
+   "cod": 3,
+   "es": "30–44",
+   "en": "30–44"
+  },
+  {
+   "cod": 4,
+   "es": "45–64",
+   "en": "45–64"
+  },
+  {
+   "cod": 5,
+   "es": "65 y más",
+   "en": "65+"
+  }
+ ]
+}

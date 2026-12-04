@@ -61,7 +61,7 @@ export function paginaAcerca(lang) {
       <h1 class="titular-1" style="margin:8px 0 24px">El Salvador, in numbers you can actually read</h1>
       <p>Six million people. Nearly two million households. One country that fits in a spreadsheet, if you know where to look.</p>
       <p><b>El Salvador by Numbers</b> takes the official data and turns it into clear figures, charts you get at a glance and tables you can download. No jargon, no 300-page PDFs.</p>
-      <p>A hobby project by <b>Diego Bado</b>, built for fun and open to everyone. Code and data on <a href="${REPO}">GitHub</a>.</p>
+      <p>A project by <b>Diego Bado</b>, open data for everyone. The code and data are on <a href="${REPO}">GitHub</a>.</p>
       ${boton("Explore the census")}
     </article>`;
   }
@@ -70,7 +70,7 @@ export function paginaAcerca(lang) {
     <h1 class="titular-1" style="margin:8px 0 24px">El Salvador, en cifras que sí se entienden</h1>
     <p>Seis millones de personas. Casi dos millones de hogares. Un país entero que cabe en una tabla, si sabes dónde buscar.</p>
     <p><b>El Salvador by Numbers</b> toma los datos oficiales y los convierte en cifras claras, gráficos que se entienden de un vistazo y tablas que puedes descargar. Sin tecnicismos y sin PDF de 300 páginas.</p>
-    <p>Un proyecto por gusto de <b>Diego Bado</b>, abierto para todos. El código y los datos están en <a href="${REPO}">GitHub</a>.</p>
+    <p>Un proyecto de <b>Diego Bado</b>, datos abiertos para todos. El código y los datos están en <a href="${REPO}">GitHub</a>.</p>
     ${boton("Explorar el censo")}
   </article>`;
 }
